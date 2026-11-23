@@ -1,5 +1,7 @@
 # BOOTSTRAP — Motor Ferrari / Skill Universal Ubuntu
 
+**Contrato de referência do projeto VivoAPK (23/11/2026):** ao executar tarefas em `martaxi-boss/Vivoapk`, ler primeiro [BOOTSTRAP próprio do VivoAPK](https://github.com/martaxi-boss/Vivoapk/blob/main/BOOTSTRAP.md). O cliente Jellyfin usa apenas `https://serveriptv.duckdns.org` e username/password Mega OTT; a gestão de subscrições fica exclusivamente no painel Mega OTT; não exigir painel/admin ao cliente, não reinstalar Pink IPTV nem fazer relay de vídeo na VPS. Distinguir objetivo do estado implementado. Isto é regra **do projeto VivoAPK**, não alteração ao funcionamento global do Ferrari.
+
 **CONSOLIDAÇÃO v1.0.22:** [Ruflo+Ferrari #42529577832](https://github.com/martaxi-boss/VPS/actions/runs/42529577832): 2 ferramentas/revisões, STL ASCII, `file-mime=text/plain`, `quality_gate=not_certified`. [Inventário #42530379999](https://github.com/martaxi-boss/VPS/actions/runs/42530379999): 458/280/40. [VPS #42530304058](https://github.com/martaxi-boss/VPS/actions/runs/42530304058): 0 caches elegíveis. [Higiene Git a6011b9](https://github.com/martaxi-boss/VPS/commit/a6011b9fd87a9ed6ddc756b616df50025048a8c4): 11 pedidos arquivados, sem SSH/release/rollback modificados. [Relatório](docs/HIGIENE_FERRARI_V1022_20261108.md).
 
 **ESTADO ATUAL (08/11/2026):** Ferrari VPS `046126279a605d331b95683ece0a26d3c464d0eb`;
